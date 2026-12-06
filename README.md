@@ -28,6 +28,6 @@ When working in larger studios or corporate environments, the indie stack maps d
 | Category | My Personal / Indie Stack | Enterprise / Studio Equivalent | Why Companies Use the Enterprise Version |
 | :--- | :--- | :--- | :--- |
 | **Task & Bug Tracking** | **Notion** *(Databases / Kanban)* | **Jira** | Enforces strict workflow gates, QA bug pipelines, sprint analytics, and scales to `50,000+` tickets. |
-| **Docs & Internal Wiki** | **Google Docs / Notion** | **Confluence** | Granular enterprise page permissions, approval sign-offs, and two-way live ticket syncing with Jira. |
+| **Docs & Internal Wiki** | **Obsidian / Google Docs / Notion** | **Confluence** | Granular enterprise page permissions, approval sign-offs, and two-way live ticket syncing with Jira. |
 | **Data & Spreadsheets** | **Google Sheets** | **Excel / Google Sheets** | Heavy number crunching, formulas, and localization tables. |
 | **Chat & Calls** | **Discord** | **Slack / Microsoft Teams** | Corporate SSO (`Okta`), legal/compliance auditing, and Office 365 calendar/email bundling. |
