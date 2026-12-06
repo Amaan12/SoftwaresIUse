@@ -1,23 +1,17 @@
-# 🛠️ Softwares I Use
+## 🛠️ Softwares I Use
 
-A clean overview of my personal/indie game development stack and how it maps to enterprise studio tools.
+### 1. Core Development (`Unity/Unreal` + `Editor` + `GitHub`)
+- **Unity/Unreal:** Game engine.
+- **Editor:** VS Code and Agent Harness.
+- **GitHub:** Git CLI, view commit list on github.com
 
----
-
-## 🎮 Personal & Indie Game Dev Stack
-
-### 1. Core Development (`Unity` + `AI` + `GitHub`)
-- **Unity:** Game engine for building, prototyping, and shipping.
-- **Antigravity IDE (AI):** Agentic coding, debugging, planning, and automating repetitive workflows directly in the repo.
-- **GitHub:** Version control (`git`), backups, and release history.
-
-### 2. Documentation & Task Management (`Notion` + `Google Docs` + `Google Sheets`)
+### 2. Documentation & Task Management & Drive (`Obsidian` + `Notion` + `Google Sheets` + `Google Drive`)
 - **Notion:** Visual task & bug management (Kanban/Database views) with sandboxed AI API access for syncing programming/bug tasks at `git push`.
-- **Google Docs:** Game Design Documents (GDD) and long-form technical documentation.
-- **Google Sheets:** Game data tables, economy/damage math, and CSV/JSON balancing exports.
+- **Obsidian:** Game Design Documents (GDD) and long-form technical documentation, also has Excalidraw so infinite moonboards, synced to GitHub, there's also Google docs but it doesn't have moonboards, diagrams, and agentic edits are inefficient.
+- **Google Drive:** Art assets are fetched from here, or some other cloud service like azure or cloudfare.
+    - **Google Sheets:** In the same google drive where there's art assets, used for Game data tables, economy/damage math, and CSV/JSON balancing exports.
 
 ### 3. Team Communication (`Discord`)
-- **Discord:** Used when collaborating with team members or playtesters (voice channels, 60fps screen sharing, and forum threads).
 
 ---
 
